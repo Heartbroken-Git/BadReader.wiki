@@ -31,7 +31,7 @@ Here is the project's roadmap for major versions.
 
 - [ ] **v1.0.0-beta**
   - [ ] Colored messages
-  - [ ] Completed README
+  - [ ] Completed README
   - [ ] Bug fixing
   - [ ] All `try..except:` and other safety clauses in
     - [ ] Killing the program with CTRL-C exits nicely (using `KeyboardInterrupt`)
