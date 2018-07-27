@@ -21,7 +21,7 @@ Here is the project's roadmap for major versions.
     - [x] `getATR` : prints the current card's Answer To Reset (ATR)
 
 - [ ] **v1.0.0-alpha**
-  - [ ] License in, both file and embedded comments in the code
+  - [x] License in, both file and embedded comments in the code
   - [ ] Can read content of card (both in raw hex and translated ASCII using command options)
   - [ ] Can write on card (both raw hex and ASCII again)
     - [ ] Can input card PIN
